@@ -1,0 +1,16 @@
+esphome:
+  name: host-command-dev
+  min_version: 2026.11.1
+
+host:
+  mac_address: "60:cf:84:e9:51:FF"
+
+logger:
+
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [host_command]
+
+host_command:

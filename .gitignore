@@ -1,0 +1,6 @@
+.venv/
+.platformio/
+.esphome/
+__pycache__/
+test_machines/
+secrets.yaml
