@@ -10,6 +10,10 @@ security reasons.
 `dev.yaml` loads the component from this checkout and targets ESPHome's native
 host platform for development without a board.
 
+For a fresh checkout, copy `dev-network.yaml.example` to
+`dev-network.yaml` and set the MAC address, host IP address, and ports
+for your machine.
+
 From `~/src/host_command`, activate your virtual environment and run the
 following. The upgrade flag also brings an existing ESPHome install up to the
 latest stable release compatible with your Python version.

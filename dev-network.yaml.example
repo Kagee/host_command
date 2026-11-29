@@ -1,0 +1,10 @@
+host:
+  mac_address: "02:00:00:00:00:01"
+  use_address: 192.0.2.10
+
+api:
+  port: 6053
+
+ota:
+  - platform: esphome
+    port: 8082
